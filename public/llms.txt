@@ -13,14 +13,19 @@ Contact: sharlmon19@gmail.com · +254 707 575 397 · WhatsApp via the "Start a p
 
 ## Selected projects
 
+- AstraeHomes: rent collection, invoicing and double-entry ledger platform for landlords, with M-Pesa payments and per-landlord data isolation (Flask, PostgreSQL, Nuxt).
+- Seico: one-command security for small Linux servers with plain-language incident explanations (https://seico.asudi.tech/).
+- Damu Dispatch: emergency blood dispatch, built for the Terumo BCT Africa Hackathon 2026 (https://sharlmon.github.io/blood-dispatch-network/).
 - Kazi Smart: AI talent marketplace and agency operating system (Next.js, Prisma, Gemini AI).
 - Hodari Stores: Kenyan commerce platform on Medusa 2 and Nuxt 4 with WhatsApp-first checkout.
 - Propflow & FindYourKeja: property management SaaS and rental discovery marketplace.
-- Weka: personal budget tracker PWA with offline sync (https://budget-now-psi.vercel.app).
+- Fluxa: personal budget tracker PWA with offline sync (https://budget-now-psi.vercel.app).
 - Fresca Premier Fresh: website, business cards, brochure and packaging for a Kenyan vegetable exporter (https://sharlmon.github.io/fresca-premier-fresh/).
 - Kilifi Creek Festival: film and arts festival platform (https://kilificreekfestival.com/).
 - Jitume Creator Hub: marketplace connecting Kenyan creatives with clients and studio spaces (https://marketplace.jitumedmf.co.ke/).
 - Rebound: offline-first habit tracking PWA (https://reboundnow-today.vercel.app).
+- ELLLATECH Horizon: multi-service company website (https://sharlmon.github.io/elllatech-site/).
+- Lensharz: baby and beauty shop with live catalogue and WhatsApp orders (https://lensharz.shop/).
 
 ## Profiles
 

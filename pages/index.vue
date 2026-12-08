@@ -200,21 +200,21 @@ useHead({
             <p class="section-number">02 / Work</p>
             <h2 id="home-work-heading">Selected systems.</h2>
           </div>
-          <p class="section-intro">Products built across hiring, commerce, property, media and offline-first web.</p>
+          <p class="section-intro">Products built across property and payments, commerce, security, hiring and offline-first web.</p>
         </div>
 
         <div class="work-list">
           <NuxtLink to="/portfolio#projects" class="work-item">
-            <span class="work-item__meta"><span>AI hiring platform</span><ArrowRight :size="17" aria-hidden="true" /></span>
-            <strong>Kazi Smart</strong>
+            <span class="work-item__meta"><span>Rent &amp; ledger platform</span><ArrowRight :size="17" aria-hidden="true" /></span>
+            <strong>AstraeHomes</strong>
           </NuxtLink>
           <NuxtLink to="/portfolio#projects" class="work-item">
             <span class="work-item__meta"><span>Multi-tenant commerce</span><ArrowRight :size="17" aria-hidden="true" /></span>
             <strong>Hodari Stores</strong>
           </NuxtLink>
           <NuxtLink to="/portfolio#projects" class="work-item">
-            <span class="work-item__meta"><span>Property software</span><ArrowRight :size="17" aria-hidden="true" /></span>
-            <strong>Propflow &amp; FindYourKeja</strong>
+            <span class="work-item__meta"><span>Server security</span><ArrowRight :size="17" aria-hidden="true" /></span>
+            <strong>Seico</strong>
           </NuxtLink>
         </div>
 

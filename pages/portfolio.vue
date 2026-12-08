@@ -1,17 +1,20 @@
 <script setup lang="ts">
 import {
   ArrowRight,
+  Baby,
   Bot,
   Building2,
   Clapperboard,
   ClipboardList,
   CloudCog,
+  Droplet,
   Code2,
   ExternalLink,
   Film,
   Github,
   Globe,
   Home,
+  KeyRound,
   Layers3,
   Leaf,
   MapPin,
@@ -21,10 +24,12 @@ import {
   ServerCog,
   ShieldCheck,
   ShoppingBag,
+  Sparkles,
   Sprout,
   TreePalm,
   Users,
   Wallet,
+  Wrench,
 } from 'lucide-vue-next'
 
 definePageMeta({
@@ -68,7 +73,7 @@ const stackGroups = [
   {
     label: 'Backend & data',
     icon: ServerCog,
-    tools: ['Node.js', 'REST APIs', 'Medusa 2', 'Prisma ORM', 'Drizzle ORM', 'Supabase', 'PocketBase', 'PostgreSQL'],
+    tools: ['Node.js', 'Python', 'Flask', 'REST APIs', 'Medusa 2', 'Prisma ORM', 'Drizzle ORM', 'Supabase', 'PocketBase', 'PostgreSQL', 'Redis', 'Celery'],
   },
   {
     label: 'AI & automation',
@@ -83,11 +88,30 @@ const stackGroups = [
   {
     label: 'Architecture',
     icon: Layers3,
-    tools: ['Multi-tenant SaaS', 'RBAC', 'Payment integrations', 'Service workers', 'Responsive web systems'],
+    tools: ['Multi-tenant SaaS', 'Row-level security', 'Double-entry ledgers', 'RBAC', 'Payment integrations', 'Service workers', 'Responsive web systems'],
   },
 ]
 
 const projects = [
+  {
+    name: 'AstraeHomes',
+    type: 'Rent collection & ledger platform',
+    kind: 'system',
+    icon: KeyRound,
+    description: 'Rent collection, invoicing and a double-entry ledger for landlords with many buildings. M-Pesa payments are confirmed with the provider before they count, and every landlord’s data is isolated by Postgres row-level security.',
+    tags: ['Flask', 'PostgreSQL RLS', 'M-Pesa Daraja'],
+    url: null,
+  },
+  {
+    name: 'Damu Dispatch',
+    type: 'Emergency blood dispatch · Hackathon',
+    kind: 'system',
+    icon: Droplet,
+    description: 'Built for the Terumo BCT Africa Hackathon 2026: finds the nearest hospital that can safely spare compatible blood in an emergency and gives an honest arrival range, on the web or by SMS from a basic phone.',
+    tags: ['Nuxt 4', 'Flask', 'SMS'],
+    url: 'https://sharlmon.github.io/blood-dispatch-network/',
+    repos: [{ label: 'Code', url: 'https://github.com/sharlmon/blood-dispatch-network' }],
+  },
   {
     name: 'Seico',
     type: 'Server security product',
@@ -186,13 +210,40 @@ const projects = [
     url: 'https://marketplace.jitumedmf.co.ke/',
   },
   {
-    name: 'Weka',
+    name: 'Fluxa',
     type: 'Personal finance PWA',
     kind: 'system',
     icon: Wallet,
     description: 'A budget tracker that splits your pay across needs, wants, savings and debt, tracks M-Pesa and bank balances, and syncs offline edits across devices.',
     tags: ['Nuxt 4', 'Neon Postgres', 'Offline sync'],
     url: 'https://budget-now-psi.vercel.app',
+  },
+  {
+    name: 'ELLLATECH Horizon',
+    type: 'Company website',
+    kind: 'website',
+    icon: Sparkles,
+    description: 'A multi-service company site for laundry, fintech, ICT and digital services, with service guides, pricing and a quote flow, plus the brand pack it is built on.',
+    tags: ['Nuxt 4', 'Tailwind 4', 'GitHub Pages'],
+    url: 'https://sharlmon.github.io/elllatech-site/',
+  },
+  {
+    name: 'Lensharz',
+    type: 'Baby & beauty shop',
+    kind: 'website',
+    icon: Baby,
+    description: 'A fast shop site that reads live products, prices and stock from the Hodari catalogue API and sends orders to the shop on WhatsApp.',
+    tags: ['Nuxt', 'Catalogue API', 'WhatsApp orders'],
+    url: 'https://lensharz.shop/',
+  },
+  {
+    name: 'Bytemend',
+    type: 'Repair & software business website',
+    kind: 'website',
+    icon: Wrench,
+    description: 'Website for a UK phone, tablet and laptop repair business, with a spam-resistant contact form built without third-party captchas or tracking.',
+    tags: ['Nuxt 4', 'Server routes', 'Privacy-first'],
+    url: null,
   },
   {
     name: 'Fresca Premier Fresh',

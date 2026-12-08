@@ -100,7 +100,7 @@ const projects = [
     icon: KeyRound,
     description: 'Rent collection, invoicing and a double-entry ledger for landlords with many buildings. M-Pesa payments are confirmed with the provider before they count, and every landlord’s data is isolated by Postgres row-level security.',
     tags: ['Flask', 'PostgreSQL RLS', 'M-Pesa Daraja'],
-    url: null,
+    url: 'https://astraehomes.com/',
   },
   {
     name: 'Damu Dispatch',

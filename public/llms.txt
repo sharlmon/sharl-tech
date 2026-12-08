@@ -13,7 +13,7 @@ Contact: sharlmon19@gmail.com · +254 707 575 397 · WhatsApp via the "Start a p
 
 ## Selected projects
 
-- AstraeHomes: rent collection, invoicing and double-entry ledger platform for landlords, with M-Pesa payments and per-landlord data isolation (Flask, PostgreSQL, Nuxt).
+- AstraeHomes: rent collection, invoicing and double-entry ledger platform for landlords, with M-Pesa payments and per-landlord data isolation (Flask, PostgreSQL, Nuxt) (https://astraehomes.com/).
 - Seico: one-command security for small Linux servers with plain-language incident explanations (https://seico.asudi.tech/).
 - Damu Dispatch: emergency blood dispatch, built for the Terumo BCT Africa Hackathon 2026 (https://sharlmon.github.io/blood-dispatch-network/).
 - Kazi Smart: AI talent marketplace and agency operating system (Next.js, Prisma, Gemini AI).
